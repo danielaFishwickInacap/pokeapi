@@ -1,1 +1,37 @@
-/* Add styles here */
+.pokemon-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px;
+  width: 200px;
+  text-align: center;
+}
+
+.pokemon-card__image {
+  width: 100%;
+  height: auto;
+}
+
+.pokemon-card__name {
+  font-size: 1.2em;
+  margin: 8px 0;
+}
+
+.pokemon-card__description {
+  font-size: 0.9em;
+  color: #666;
+}
+
+.search-container {
+  margin: 16px;
+  text-align: center;
+}
+
+.search-container__input {
+  padding: 8px;
+  width: 200px;
+}
+
+.search-container__button {
+  padding: 8px 16px;
+}
